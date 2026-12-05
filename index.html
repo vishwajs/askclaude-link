@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Claude</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;padding:16px;text-align:center;color:#222;background:#faf7f2}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:12px;background:#d97757;color:#fff;text-decoration:none;font-weight:600}</style>
+</head>
+<body>
+<div>
+<p>Returning to Ask Claude…</p>
+<a id="open" href="askclaudeglasses://">Open Ask Claude</a>
+</div>
+<script>
+// Meta AI sends its registration reply here. Pass it on to the Ask Claude app,
+// keeping everything after the address (the ?... and #... parts).
+var target = "askclaudeglasses://" + window.location.search + window.location.hash;
+document.getElementById("open").href = target;
+window.location.replace(target);
+</script>
+</body>
+</html>
